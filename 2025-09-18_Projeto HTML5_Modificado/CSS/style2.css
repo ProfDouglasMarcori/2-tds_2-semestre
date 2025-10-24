@@ -1,0 +1,282 @@
+/* Importação de fontes do Google Fonts para um visual mais moderno */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+/* Reset básico para remover margens e preenchimentos padrão do navegador */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilos globais para o corpo da página */
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f7f6; /* Um fundo suave */
+    scroll-behavior: smooth; /* Para rolagem suave */
+}
+
+/* Centraliza o conteúdo e define uma largura máxima */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Estilo do cabeçalho principal */
+.main-header {
+    background-color: #2c3e50; /* Azul escuro */
+    color: #fff;
+    padding: 15px 0;
+    position: sticky; /* Cabeçalho fixo ao rolar */
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px; /* Espaçamento entre os itens do menu */
+}
+
+.main-nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 5px 10px;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.main-nav a:hover {
+    color: #8e44ad; /* Roxo vibrante ao passar o mouse */
+    transform: translateY(-2px);
+}
+
+/* Estilo da seção hero (introdução) */
+#hero-section {
+    background: linear-gradient(135deg, #3498db, #8e44ad); /* Gradiente moderno */
+    color: #fff;
+    text-align: center;
+    padding: 100px 20px;
+    min-height: 50vh; /* Ocupa pelo menos metade da altura da tela */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.hero-content h2 {
+    font-size: 3em;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.hero-content p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+    max-width: 700px;
+}
+
+.btn-scroll {
+    display: inline-block;
+    background-color: #2c3e50;
+    color: #fff;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 600;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.btn-scroll:hover {
+    background-color: #34495e;
+    transform: translateY(-3px);
+}
+
+/* Estilo para cada seção de carreira */
+.career-section {
+    padding: 80px 0;
+    transition: background-color 0.3s ease;
+}
+
+.career-section:nth-child(even) { /* Alterna a cor de fundo para quebrar a monotonia */
+    background-color: #eef2f1;
+}
+
+.career-section .section-title {
+    text-align: center;
+    font-size: 2.5em;
+    color: #2c3e50;
+    margin-bottom: 60px;
+    position: relative;
+    padding-bottom: 15px;
+}
+
+.career-section .section-title::after { /* Linha decorativa abaixo do título */
+    content: '';
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background-color: #3498db;
+    border-radius: 2px;
+}
+
+.content-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 40px; /* Espaçamento entre texto e imagem */
+    margin-bottom: 40px;
+    flex-wrap: wrap; /* Permite que os itens quebrem linha em telas menores */
+}
+
+.content-wrapper p {
+    flex: 1; /* Ocupa o espaço disponível */
+    font-size: 1.1em;
+    text-align: justify;
+    line-height: 1.8;
+}
+
+.image-container {
+    flex: 1; /* Ocupa o espaço disponível */
+    text-align: center;
+    min-width: 280px; /* Garante que a imagem não fique muito pequena */
+    position: relative;
+    overflow: hidden; /* Para o efeito de zoom */
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease; /* Transição para o efeito de hover */
+}
+
+.image-container img {
+    max-width: 100%; /* Imagens responsivas */
+    height: auto;
+    display: block;
+    border-radius: 10px;
+    transition: transform 0.5s ease; /* Transição para o zoom */
+}
+
+.image-container:hover img {
+    transform: scale(1.05); /* Efeito de zoom ao passar o mouse */
+}
+
+/* Para alternar a ordem de texto e imagem */
+.content-wrapper.reverse {
+    flex-direction: row-reverse;
+}
+
+/* Estilo do rodapé */
+.main-footer {
+    background-color: #2c3e50;
+    color: #fff;
+    text-align: center;
+    padding: 30px 0;
+    font-size: 0.9em;
+    margin-top: 50px;
+}
+
+/* --- Animações CSS (usadas com jQuery) --- */
+
+/* Estado inicial (escondido) para elementos que serão animados */
+.animated-section {
+    opacity: 0;
+    transform: translateY(50px); /* Começa um pouco abaixo */
+    transition: opacity 1s ease-out, transform 1s ease-out;
+}
+
+/* Estado final (visível) para elementos que serão animados */
+.animated-section.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Variações de animação */
+.animated-section.fade-in-up {
+    transform: translateY(50px);
+}
+.animated-section.fade-in-left {
+    transform: translateX(-50px);
+}
+.animated-section.fade-in-right {
+    transform: translateX(50px);
+}
+
+.animated-section.is-visible.fade-in-up {
+    transform: translateY(0);
+}
+.animated-section.is-visible.fade-in-left {
+    transform: translateX(0);
+}
+.animated-section.is-visible.fade-in-right {
+    transform: translateX(0);
+}
+
+
+/* --- Responsividade (Media Queries) --- */
+@media (max-width: 768px) {
+    .main-nav ul {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .hero-content h2 {
+        font-size: 2.2em;
+    }
+
+    .hero-content p {
+        font-size: 1em;
+    }
+
+    .career-section .section-title {
+        font-size: 2em;
+    }
+
+    .content-wrapper,
+    .content-wrapper.reverse {
+        flex-direction: column; /* Em telas pequenas, imagem e texto ficam um abaixo do outro */
+        text-align: center;
+    }
+
+    .image-container {
+        margin-top: 30px; /* Espaçamento entre texto e imagem em mobile */
+    }
+
+    .content-wrapper p {
+        text-align: left; /* Manter parágrafos justificados */
+    }
+}
+
+@media (max-width: 480px) {
+    .main-nav ul {
+        gap: 10px;
+        padding: 0 10px;
+    }
+    .main-nav a {
+        font-size: 0.9em;
+    }
+    .hero-content h2 {
+        font-size: 1.8em;
+    }
+    .hero-content p {
+        font-size: 0.9em;
+    }
+    .btn-scroll {
+        padding: 12px 25px;
+        font-size: 0.9em;
+    }
+    .career-section {
+        padding: 60px 0;
+    }
+    .career-section .section-title {
+        font-size: 1.8em;
+        margin-bottom: 40px;
+    }
+    .content-wrapper p {
+        font-size: 0.95em;
+    }
+}

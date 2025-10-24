@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documentação HTML5 Interativa</title>
+    <!-- Google Fonts - Exemplo: Poppins para texto, Montserrat para títulos -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    <!-- Link para o CSS customizado -->
+    <link rel="stylesheet" href="CSS/html5.css">
+</head>
+<body>
+
+    <!-- Header da Página -->
+    <header class="main-header">
+        <div class="container">
+            <a href="#" class="logo">
+                <img src="img/html5_logo.png" alt="HTML5 Logo" class="logo-img">
+                HTML5
+            </a>
+            <nav class="main-nav">
+                <button class="menu-toggle" aria-label="Abrir menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-list">
+                    <li><a href="#introducao" class="nav-link">Introdução</a></li>
+                    <li><a href="#origem" class="nav-link">Origem e Desenvolvimento</a></li>
+                    <li><a href="#evolucao" class="nav-link">Evolução</a></li>
+                    <li><a href="#importancia" class="nav-link">Importância Atual</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Seção Hero / Introdução -->
+        <section id="introducao" class="hero-section fade-in-on-scroll">
+            <div class="container text-center">
+                <h1>Descubra o Poder do HTML5</h1>
+                <p class="lead">A linguagem que revolucionou a web e continua moldando o futuro digital.</p>
+                <img src="img/html5.png" alt="Ícone do HTML5" class="hero-img">
+                <a href="#origem" class="btn primary-btn scroll-link">Começar a Explorar</a>
+            </div>
+        </section>
+
+        <!-- Seção de Conteúdo: Origem e Desenvolvimento -->
+        <section id="origem" class="content-section fade-in-on-scroll">
+            <div class="container">
+                <h2>1. Origem e Desenvolvimento do HTML5</h2>
+                <p>O HTML5 representa a quinta e mais significativa revisão da linguagem de marcação padrão para a World Wide Web, o HTML (HyperText Markup Language). Sua criação não foi uma evolução linear, mas sim uma resposta às crescentes necessidades da web moderna e às limitações das versões anteriores.</p>
+
+                <div class="accordion">
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <h3>1.1. O Cenário Pré-HTML5</h3>
+                            <span class="icon">▼</span>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Antes do HTML5, o HTML4 e o XHTML 1.0/1.1 eram os padrões predominantes. Embora eficazes para a criação de documentos estáticos, eles apresentavam deficiências significativas para aplicações web mais dinâmicas e interativas:</p>
+                            <ul>
+                                <li><strong>Dependência de Plugins:</strong> Funcionalidades como vídeo, áudio, animações e jogos exigiam plugins de terceiros (e.g., Adobe Flash, Microsoft Silverlight), que eram frequentemente problemáticos em termos de segurança, desempenho e compatibilidade entre navegadores e sistemas operacionais.</li>
+                                <li><strong>Falta de Semântica:</strong> A estrutura do HTML4 era genérica, com elementos como <code>&lt;div&gt;</code> e <code>&lt;span&gt;</code> sendo usados em excesso para propósitos estruturais e estilísticos. Isso dificultava a interpretação do conteúdo por máquinas (motores de busca, tecnologias assistivas) e a manutenção do código.</li>
+                                <li><strong>APIs Limitadas:</strong> Não havia APIs nativas para muitas funcionalidades comuns em aplicações desktop, como armazenamento local, manipulação de gráficos avançados ou comunicação em tempo real.</li>
+                                <li><strong>Fragmentação:</strong> A falta de um padrão unificado e a concorrência entre navegadores levaram a implementações inconsistentes e à necessidade de hacks e workarounds.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <h3>1.2. O Surgimento do HTML5</h3>
+                            <span class="icon">▼</span>
+                        </button>
+                        <div class="accordion-content">
+                            <p>A iniciativa para o HTML5 começou em 2004 com o <strong>WHATWG (Web Hypertext Application Technology Working Group)</strong>, formado por desenvolvedores das empresas Apple, Mozilla e Opera. Eles estavam insatisfeitos com a lentidão e a abordagem do W3C (World Wide Web Consortium), que na época estava focado no desenvolvimento do XHTML 2.0 – uma versão que não era retrocompatível com o HTML4 e focava mais na pureza XML do que nas necessidades práticas dos desenvolvedores web.</p>
+                            <p>O WHATWG propôs uma abordagem mais pragmática e iterativa, focada na retrocompatibilidade, nas necessidades reais dos desenvolvedores e na facilidade de uso para o "usuário comum". Seu objetivo principal era criar uma plataforma mais rica para aplicações web, reduzindo a necessidade de plugins.</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <h3>1.3. Principais Marcos e Desafios</h3>
+                            <span class="icon">▼</span>
+                        </button>
+                        <div class="accordion-content">
+                            <ul>
+                                <li><strong>2004:</strong> Fundação do WHATWG e início do trabalho no que viria a ser o HTML5.</li>
+                                <li><strong>2007:</strong> O W3C reconhece o trabalho do WHATWG e decide parar o desenvolvimento do XHTML 2.0, adotando o HTML5 como sua próxima geração de HTML.</li>
+                                <li><strong>2008:</strong> Publicação do primeiro rascunho público do HTML5.</li>
+                                <li><strong>2011:</strong> O W3C publica a "Last Call" para o HTML5, indicando que a especificação estava madura, mas ainda havia um longo caminho para a recomendação final.</li>
+                                <li><strong>2012:</strong> O WHATWG e o W3C divergem sobre o processo de padronização, com o WHATWG focando em um "Live Standard" (um padrão que está sempre evoluindo) e o W3C visando um padrão "completo" com versões estáveis. Apesar das diferenças, os esforços de padronização continuaram em paralelo.</li>
+                                <li><strong>2014:</strong> O W3C publica a <strong>Recomendação Oficial do HTML5</strong>. Este foi um marco significativo, solidificando o HTML5 como o padrão oficial da web.</li>
+                                <li><strong>2016 (HTML5.1):</strong> Primeira Recomendação Revisada do HTML5 pelo W3C, focando em estabilidade e melhorias incrementais.</li>
+                                <li><strong>2017 (HTML5.2):</strong> Segunda Recomendação Revisada, adicionando novas funcionalidades e refinamentos.</li>
+                            </ul>
+                            <h4>Desafios Enfrentados:</h4>
+                            <ul>
+                                <li><strong>Concorrência e Fragmentação:</strong> A transição para o HTML5 exigiu a colaboração e a adoção por parte de grandes players de navegadores (Chrome, Firefox, Safari, Edge/IE). A implementação de novas funcionalidades era inconsistente no início, exigindo que os desenvolvedores usassem prefixos de fornecedores e bibliotecas de compatibilidade.</li>
+                                <li><strong>Disputas de Padronização:</strong> A coexistência de dois grupos (WHATWG e W3C) com abordagens diferentes para a especificação gerou certa confusão. Eventualmente, em 2019, o W3C e o WHATWG concordaram em colaborar em um único padrão HTML.</li>
+                                <li><strong>Retrocompatibilidade:</strong> Garantir que o HTML5 fosse retrocompatível com versões anteriores foi um desafio técnico complexo, mas crucial para a sua ampla aceitação.</li>
+                                <li><strong>Educação e Adoção:</strong> Foi necessário um esforço considerável para educar desenvolvedores e designers sobre as novas funcionalidades e melhores práticas do HTML5.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de Conteúdo: Evolução -->
+        <section id="evolucao" class="content-section bg-light fade-in-on-scroll">
+            <div class="container">
+                <h2>2. Evolução do HTML5 ao Longo do Tempo</h2>
+                <p>O HTML5 não foi uma versão estática; ele continuou a evoluir com atualizações incrementais (HTML5.1, HTML5.2 e o padrão "Live" do WHATWG) que introduziram novas características e aprimoraram as existentes.</p>
+
+                <div class="accordion">
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <h3>2.1. Características Principais Introduzidas na Versão Inicial (HTML5.0 - 2014)</h3>
+                            <span class="icon">▼</span>
+                        </button>
+                        <div class="accordion-content">
+                            <h4>Novos Elementos Semânticos:</h4>
+                            <ul>
+                                <li><code>&lt;header&gt;</code>: Introdução ao conteúdo de uma seção ou documento.</li>
+                                <li><code>&lt;nav&gt;</code>: Links de navegação.</li>
+                                <li><code>&lt;article&gt;</code>: Conteúdo independente, como post de blog ou notícia.</li>
+                                <li><code>&lt;section&gt;</code>: Seção genérica de um documento.</li>
+                                <li><code>&lt;aside&gt;</code>: Conteúdo relacionado, mas separado do principal (e.g., sidebars).</li>
+                                <li><code>&lt;footer&gt;</code>: Informações de rodapé de uma seção ou documento.</li>
+                                <li><code>&lt;main&gt;</code>: Conteúdo principal do corpo de um documento.</li>
+                                <li><code>&lt;figure&gt;</code>, <code>&lt;figcaption&gt;</code>: Para conteúdo auto-contido, como imagens com legendas.</li>
+                            </ul>
+                            <p>Melhorou drasticamente a acessibilidade e a indexação por motores de busca.</p>
+                            <h4>Suporte a Multimídia Nativa:</h4>
+                            <ul>
+                                <li><code>&lt;video&gt;</code>: Inserção de vídeos diretamente sem plugins.</li>
+                                <li><code>&lt;audio&gt;</code>: Inserção de áudio diretamente sem plugins.</li>
+                            </ul>
+                            <p>Proporcionou uma experiência de multimídia mais robusta, segura e compatível com dispositivos móveis.</p>
+                            <h4>Canvas e SVG:</h4>
+                            <ul>
+                                <li><code>&lt;canvas&gt;</code>: Para renderização dinâmica de gráficos 2D e animações via JavaScript. Ideal para jogos, visualização de dados e edição de imagens.</li>
+                                <li><strong>SVG (Scalable Vector Graphics)</strong>: Para gráficos vetoriais que escalam sem perda de qualidade, diretamente incorporados ou linkados. Ideal para logotipos, ícones e ilustrações.</li>
+                            </ul>
+                            <h4>Novos Tipos de Input para Formulários:</h4>
+                            <p><code>type="date"</code>, <code>type="time"</code>, <code>type="email"</code>, <code>type="url"</code>, <code>type="number"</code>, <code>type="range"</code>, <code>type="color"</code>, <code>type="search"</code>. Melhorou a usabilidade, validação e acessibilidade dos formulários, especialmente em dispositivos móveis.</p>
+                            <h4>APIs para Armazenamento Local:</h4>
+                            <p><code>localStorage</code> e <code>sessionStorage</code>: Permitem que as aplicações web armazenem dados diretamente no navegador do usuário, persistindo entre sessões ou apenas durante a sessão atual. Ideal para cache, preferências de usuário e dados offline.</p>
+                            <h4>Geolocation API:</h4>
+                            <p>Permite que as aplicações web acessem a localização geográfica do usuário (com permissão explícita). Fundamental para aplicações baseadas em localização.</p>
+                            <h4>WebSockets:</h4>
+                            <p>Fornece uma comunicação full-duplex sobre uma única conexão TCP, permitindo a comunicação em tempo real entre o navegador e o servidor. Essencial para chat, jogos multiplayer e notificações instantâneas.</p>
+                            <h4>Web Workers:</h4>
+                            <p>Permite que scripts JavaScript sejam executados em threads de fundo separados, sem bloquear a interface do usuário. Melhora o desempenho e a responsividade de aplicações complexas.</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <h3>2.2. Melhorias em Atualizações Posteriores (HTML5.1, HTML5.2 e Padrão Live)</h3>
+                            <span class="icon">▼</span>
+                        </button>
+                        <div class="accordion-content">
+                            <h4>HTML5.1 (2016):</h4>
+                            <ul>
+                                <li>Inclusão do elemento <code>&lt;details&gt;</code> e <code>&lt;summary&gt;</code> para widgets de detalhes/divulgação nativos.</li>
+                                <li>Atributo <code>nonce</code> para scripts e estilos para maior segurança (Content Security Policy).</li>
+                                <li>Elemento <code>&lt;menuitem&gt;</code> para menus contextuais (embora sua implementação tenha sido limitada).</li>
+                            </ul>
+                            <h4>HTML5.2 (2017):</h4>
+                            <ul>
+                                <li>O <code>&lt;dialog&gt;</code> elemento para caixas de diálogo e modais (inicialmente como parte do HTML5.1, mas solidificado no 5.2).</li>
+                                <li>Aprimoramentos de acessibilidade e semântica em vários elementos.</li>
+                                <li>Remoção de elementos obsoletos ou menos utilizados.</li>
+                            </ul>
+                            <h4>Padrão "Live" (WHATWG):</h4>
+                            <p>O WHATWG mantém o padrão HTML como um documento "vivo", o que significa que ele está em constante atualização. Novas funcionalidades e aprimoramentos são adicionados à medida que surgem e são implementados pelos navegadores. Isso inclui:</p>
+                            <ul>
+                                <li><strong>Custom Elements (Web Components):</strong> Permite a criação de tags HTML personalizadas.</li>
+                                <li><strong>Shadow DOM (Web Components):</strong> Permite encapsular o DOM e o estilo de um componente.</li>
+                                <li><strong>Templates (Web Components):</strong> Fornece uma maneira de declarar fragmentos de marcação que não são renderizados imediatamente.</li>
+                                <li><strong>Intersection Observer API:</strong> Permite detectar quando um elemento entra ou sai da viewport, útil para lazy loading e animações.</li>
+                                <li><strong>Payment Request API:</strong> Facilita a integração de pagamentos na web.</li>
+                                <li><strong>Web Share API:</strong> Permite que aplicações web utilizem a funcionalidade de compartilhamento nativa do sistema operacional.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de Conteúdo: Importância Atual -->
+        <section id="importancia" class="content-section fade-in-on-scroll">
+            <div class="container">
+                <h2>3. A Importância do HTML5 nos Dias Atuais</h2>
+                <p>O HTML5 é, sem dúvida, a espinha dorsal da web moderna. Suas capacidades transformaram a maneira como as aplicações são construídas e como os usuários interagem com elas.</p>
+
+                <div class="accordion">
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <h3>3.1. Seu Papel na Estruturação de Conteúdo Web</h3>
+                            <span class="icon">▼</span>
+                        </button>
+                        <div class="accordion-content">
+                            <ul>
+                                <li><strong>Melhor Compreensão do Conteúdo:</strong> Em vez de usar <code>div id="header"</code>, <code>div class="nav"</code>, o HTML5 oferece <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;article&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;footer&gt;</code> e <code>&lt;aside&gt;</code>. Isso permite que navegadores, motores de busca e tecnologias assistivas (como leitores de tela) compreendam o propósito de cada parte do conteúdo, não apenas sua apresentação.</li>
+                                <li><strong>Otimização para Motores de Busca (SEO):</strong> A semântica aprimorada ajuda os motores de busca a indexar e ranquear o conteúdo de forma mais eficaz, pois eles podem identificar melhor o conteúdo principal, a navegação e outras seções importantes.</li>
+                                <li><strong>Acessibilidade:</strong> Elementos semânticos tornam a web mais acessível para usuários com deficiências. Leitores de tela podem navegar por pontos de referência significativos (header, nav, main, footer) e apresentar o conteúdo de forma mais lógica.</li>
+                                <li><strong>Manutenibilidade do Código:</strong> O código se torna mais legível e fácil de manter por equipes de desenvolvimento, pois a função de cada elemento é clara pelo seu nome da tag.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <h3>3.2. Suas Características que Melhoram a Experiência do Usuário</h3>
+                            <span class="icon">▼</span>
+                        </button>
+                        <div class="accordion-content">
+                            <ul>
+                                <li><strong>Multimídia Integrada:</strong> A capacidade nativa de incorporar vídeo e áudio remove a dependência de plugins, tornando a reprodução de mídia mais fluida, segura e universalmente compatível.</li>
+                                <li><strong>Formulários Aprimorados:</strong> Novos tipos de input e atributos de validação reduzem a necessidade de JavaScript complexo para validação básica, melhoram a usabilidade em dispositivos móveis (e.g., teclados numéricos para <code>type="number"</code>) e tornam a entrada de dados mais intuitiva.</li>
+                                <li><strong>Gráficos e Animações Ricas:</strong> O elemento <code>&lt;canvas&gt;</code> e o suporte a SVG permitem a criação de jogos complexos, visualizações de dados interativas, ferramentas de edição de imagem e animações sem a necessidade de plugins externos.</li>
+                                <li><strong>Interatividade e Responsividade:</strong> APIs como Geolocation e Device Orientation permitem que as aplicações respondam ao ambiente físico do usuário, criando experiências mais personalizadas e imersivas.</li>
+                                <li><strong>Offline First e Cache:</strong> Com <code>localStorage</code>, <code>sessionStorage</code> e Service Workers (que evoluíram do AppCache), as aplicações podem armazenar dados e recursos offline, permitindo que funcionem mesmo sem conexão à internet ou carreguem muito mais rapidamente.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <h3>3.3. Sua Influência no Desenvolvimento de Aplicações Web Modernas</h3>
+                            <span class="icon">▼</span>
+                        </button>
+                        <div class="accordion-content">
+                            <ul>
+                                <li><strong>Plataforma para Single Page Applications (SPAs):</strong> Juntamente com JavaScript frameworks (React, Angular, Vue.js), o HTML5 fornece os elementos estruturais e APIs necessárias para construir SPAs que se comportam como aplicações desktop.</li>
+                                <li><strong>Real-time Web:</strong> A WebSockets API é essencial para aplicações que exigem comunicação em tempo real, como chats, painéis de controle ao vivo, jogos multiplayer online e sistemas de notificação.</li>
+                                <li><strong>Cross-Platform Development:</strong> As funcionalidades do HTML5, aliadas a tecnologias como CSS3 e JavaScript, permitem o desenvolvimento de aplicações que rodam de forma consistente em diferentes navegadores e dispositivos, incluindo Progressive Web Apps (PWAs).</li>
+                                <li><strong>Redução da Dependência de Native Apps:</strong> Com recursos como acesso a hardware (câmera, microfone via <code>getUserMedia</code>), armazenamento offline e notificações push (via Service Workers), o HTML5 permite que as aplicações web ofereçam uma experiência próxima à de aplicações nativas, reduzindo a barreira de entrada para usuários e desenvolvedores.</li>
+                                <li><strong>Web Components:</strong> A capacidade de criar componentes UI reutilizáveis e encapsulados (Custom Elements, Shadow DOM, Templates) facilita o desenvolvimento modular e a manutenção de aplicações complexas.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <h3>3.4. Sua Compatibilidade com Diferentes Dispositivos e Plataformas</h3>
+                            <span class="icon">▼</span>
+                        </button>
+                        <div class="accordion-content">
+                            <ul>
+                                <li><strong>Design Responsivo:</strong> A combinação de HTML5 (estrutura semântica), CSS3 (media queries) e JavaScript permite que os websites e aplicações se adaptem fluidamente a diferentes tamanhos de tela, desde desktops grandes a smartphones. O HTML5, por si só, não é responsivo, mas fornece a base estrutural e os atributos que facilitam o design responsivo (e.g., <code>srcset</code> para imagens).</li>
+                                <li><strong>Mobile-First:</strong> Dada a explosão de dispositivos móveis, o HTML5 foi projetado desde o início para ser compatível com essas plataformas. Elementos como novos tipos de input de formulários melhoram a usabilidade em telas sensíveis ao toque, e a capacidade de incorporar mídia nativamente é crucial para o consumo de conteúdo móvel.</li>
+                                <li><strong>Compatibilidade entre Navegadores:</strong> Embora a implementação tenha tido seus desafios iniciais, a maioria dos navegadores modernos (Chrome, Firefox, Safari, Edge, Opera) hoje oferece excelente suporte ao HTML5, garantindo uma experiência consistente para o usuário final.</li>
+                                <li><strong>Aplicações Híbridas e PWAs:</strong> O HTML5 é a base para o desenvolvimento de aplicações híbridas (e.g., usando frameworks como Apache Cordova ou Ionic) que empacotam conteúdo web em um invólucro nativo. Mais recentemente, é o pilar dos Progressive Web Apps (PWAs), que oferecem recursos de aplicações nativas (offline, ícone na tela inicial, notificações) diretamente através do navegador.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <h3>3.5. Exemplos Práticos de Como o HTML5 é Utilizado em Projetos Web Contemporâneos</h3>
+                            <span class="icon">▼</span>
+                        </button>
+                        <div class="accordion-content">
+                            <p>O HTML5 está presente em praticamente todas as experiências digitais modernas.</p>
+                            <ul>
+                                <li><strong>Serviços de Streaming de Vídeo/Áudio:</strong> Netflix, YouTube, Spotify utilizam as tags <code>&lt;video&gt;</code> e <code>&lt;audio&gt;</code> para oferecer reprodução de mídia de alta qualidade sem plugins, adaptando-se a diferentes larguras de banda e dispositivos.</li>
+                                <li><strong>Jogos Online no Navegador:</strong> Plataformas como Google Stadia (que usa WebRTC para streaming de jogos), ou jogos simples desenvolvidos com Canvas (como muitos jogos no Facebook ou em sites de jogos online), demonstram o poder do HTML5 para gráficos e interatividade complexos.</li>
+                                <li><strong>Aplicações de Mapas e Geolocation:</strong> Google Maps, Waze e outros serviços de localização utilizam a Geolocation API do HTML5 para determinar a posição do usuário e oferecer rotas, pontos de interesse e informações contextuais.</li>
+                                <li><strong>Editores Online e Ferramentas de Design:</strong> Ferramentas como Figma (para design colaborativo), Google Docs (processador de texto), Canva (design gráfico) exploram a Canvas API, Web Workers e Web Storage para criar interfaces ricas e com alto desempenho.</li>
+                                <li><strong>Redes Sociais e Aplicações de Chat:</strong> Facebook, Twitter e WhatsApp Web utilizam WebSockets para atualizações em tempo real, notificações e comunicação instantânea entre usuários.</li>
+                                <li><strong>E-commerce:</strong> Lojas online utilizam os novos tipos de formulários para pagamentos mais fáceis, armazenamento local para carrinhos de compras persistentes e semântica para melhor SEO e acessibilidade dos produtos.</li>
+                                <li><strong>Progressive Web Apps (PWAs):</strong> Aplicações como Twitter Lite, Pinterest e Starbucks PWA mostram como o HTML5, com a adição de Service Workers e um manifesto web, pode oferecer uma experiência de aplicação nativa diretamente do navegador, incluindo funcionalidade offline e acesso rápido pela tela inicial.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer da Página -->
+    <footer class="main-footer">
+        <div class="container text-center">
+            <p>&copy; 2023 Documentação HTML5. Todos os direitos reservados.</p>
+            <p>Desenvolvido com ❤️ e muito código.</p>
+        </div>
+    </footer>
+
+    <!-- Botão Voltar ao Topo -->
+    <button id="backToTopBtn" title="Voltar ao Topo">↑</button>
+
+    <!-- Link para a biblioteca jQuery (CDN) -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <!-- Link para o JavaScript customizado -->
+    <script src="JS/html5.js"></script>
+</body>
+</html>

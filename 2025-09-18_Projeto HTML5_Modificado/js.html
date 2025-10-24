@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introdução ao JavaScript</title>
+    <!-- Link para o arquivo CSS personalizado -->
+    <link rel="stylesheet" href="CSS/js.css">
+    <!-- Link para a biblioteca jQuery via CDN -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+</head>
+<body>
+    <header class="main-header">
+        <h1>Introdução ao JavaScript</h1>
+        <nav class="main-nav">
+            <button class="nav-toggle" aria-label="Abrir Menu">☰</button>
+            <ul class="nav-list">
+                <li><a href="#introducao">Introdução</a></li>
+                <li><a href="#historia">História</a></li>
+                <li><a href="#caracteristicas">Características</a></li>
+                <li><a href="#aplicacoes">Aplicações</a></li>
+                <li><a href="#exemplos">Exemplos de Uso</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section id="introducao" class="content-section">
+            <img src="img/js.png" alt="Logo JavaScript" class="section-image">
+            <h2>1. Introdução ao JavaScript</h2>
+            <p><strong>JavaScript (JS)</strong> é uma linguagem de programação de alto nível, interpretada e dinamicamente tipada, que se tornou um pilar fundamental para o desenvolvimento web. Originalmente criada para adicionar interatividade e dinamismo às páginas HTML no navegador, sua importância cresceu exponencialmente. Hoje, o JavaScript transcende o ambiente do navegador, sendo utilizado em diversas plataformas.</p>
+            <p>Sua capacidade de manipular o DOM (Document Object Model) permite que desenvolvedores criem experiências de usuário ricas e responsivas, desde validações de formulários até complexas animações e aplicações de página única (SPAs).</p>
+        </section>
+
+        <section id="historia" class="content-section">
+            <h2>2. História do JavaScript</h2>
+            <p>O JavaScript foi criado por <strong>Brendan Eich</strong> em 1995, enquanto trabalhava na Netscape Communications. Inicialmente chamada de LiveScript, a linguagem foi desenvolvida em apenas 10 dias para ser uma linguagem de script leve para o navegador Netscape Navigator 2.0.</p>
+            <p>Com o lançamento do Netscape Navigator 2.0 Beta em dezembro de 1995, a linguagem foi renomeada para JavaScript, aproveitando o hype em torno da popularidade do Java na época, embora as duas linguagens fossem fundamentalmente diferentes em design e propósito. Em 1997, o JavaScript foi padronizado pela Ecma International sob o nome <strong>ECMAScript</strong>, garantindo sua interoperabilidade e evolução.</p>
+        </section>
+
+        <section id="caracteristicas" class="content-section">
+            <h2>3. Características do JavaScript</h2>
+            <ul class="feature-list">
+                <li><strong>Linguagem de Script:</strong> É uma linguagem interpretada, não compilada, o que facilita o desenvolvimento e teste.</li>
+                <li><strong>Tipagem Dinâmica e Fraca:</strong> Variáveis não precisam ter seu tipo declarado e podem mudar de tipo durante a execução do programa.</li>
+                <li><strong>Orientada a Objetos (baseada em protótipos):</strong> Permite a criação de objetos e a herança de propriedades e métodos através de protótipos.</li>
+                <li><strong>Multi-paradigma:</strong> Suporta programação imperativa, funcional e orientada a objetos.</li>
+                <li><strong>Assíncrona e Não Bloqueante:</strong> Especialmente no navegador e com Node.js, permite operações que não bloqueiam a execução do programa (e.g., requisições de rede).</li>
+                <li><strong>Single-threaded:</strong> Por padrão, executa uma única sequência de comandos por vez, mas utiliza o Event Loop para gerenciar operações assíncronas.</li>
+            </ul>
+            <button class="toggle-features-btn">Mostrar/Esconder Detalhes</button>
+            <div class="hidden-details">
+                <p>Detalhes adicionais sobre as características podem ser expandidos aqui. Por exemplo, a flexibilidade da tipagem dinâmica pode ser tanto uma vantagem quanto uma desvantagem, exigindo atenção extra do desenvolvedor.</p>
+            </div>
+        </section>
+
+        <section id="aplicacoes" class="content-section">
+            <h2>4. Aplicações do JavaScript</h2>
+            <div class="grid-container">
+                <article class="grid-item">
+                    <h3>Desenvolvimento Web (Front-end)</h3>
+                    <p>O uso mais conhecido do JavaScript. Com frameworks e bibliotecas como <strong>React, Angular e Vue.js</strong>, é possível criar Single Page Applications (SPAs) e interfaces de usuário complexas.</p>
+                </article>
+                <article class="grid-item">
+                    <h3>Desenvolvimento Web (Back-end)</h3>
+                    <p>Com o <strong>Node.js</strong>, o JavaScript pode ser usado para construir servidores robustos, APIs RESTful e aplicações de tempo real, permitindo uma stack de desenvolvimento completa com uma única linguagem.</p>
+                </article>
+                <article class="grid-item">
+                    <h3>Desenvolvimento Mobile</h3>
+                    <p>Ferramentas como <strong>React Native e Ionic</strong> permitem o desenvolvimento de aplicativos móveis nativos e híbridos usando JavaScript, reutilizando grande parte do código e do conhecimento web.</p>
+                </article>
+                <article class="grid-item">
+                    <h3>Desenvolvimento Desktop</h3>
+                    <p>Com o <strong>Electron</strong>, é possível criar aplicações desktop multiplataforma usando tecnologias web (HTML, CSS, JavaScript), exemplos notáveis incluem VS Code e Slack.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="exemplos" class="content-section">
+            <h2>5. Exemplos de Uso</h2>
+            <h3>Manipulação de DOM com JavaScript e jQuery</h3>
+            <div class="dom-example">
+                <p id="paragrafo-exemplo">Este é um parágrafo de exemplo.</p>
+                <button id="mudar-texto-btn" class="action-btn">Mudar Texto (jQuery)</button>
+                <button id="mudar-cor-btn" class="action-btn">Mudar Cor (JS Puro)</button>
+            </div>
+
+            <h3>Tratamento de Eventos</h3>
+            <div class="event-example">
+                <div id="area-interativa" class="interactive-area">Passe o mouse aqui!</div>
+                <p id="mouse-coords">Coordenadas: (0, 0)</p>
+            </div>
+
+            <h3>Animações Visuais (jQuery)</h3>
+            <div class="animation-example">
+                <button id="toggle-box-btn" class="action-btn">Mostrar/Esconder Caixa</button>
+                <div id="animated-box" class="animated-box"></div>
+            </div>
+
+            <div class="ajax-example">
+                <h3>Requisição AJAX (jQuery)</h3>
+                <button id="carregar-dados-btn" class="action-btn">Carregar Dados</button>
+                <div id="ajax-result" class="ajax-result"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2025 Introdução ao JavaScript. Desenvolvido por [Seu Nome/AI Model].</p>
+        <p>Data e Hora Atual: <span id="current-datetime"></span></p>
+    </footer>
+
+    <!-- Link para o arquivo JavaScript personalizado (defer para garantir que o DOM esteja carregado) -->
+    <script src="JS/js.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background: #f8f9fa;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.topo {
+  background: #0077b6;
+  color: #fff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.topo-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+}
+
+.logo { height: 60px; }
+
+.menu {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.menu a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  align-items: center;
+  padding: 60px 0;
+}
+
+.hero img { width: 100%; border-radius: 10px; }
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  padding: 40px 0;
+}
+
+.video {
+  text-align: center;
+  padding: 40px 0;
+}
+
+.rodape {
+  background: #023e8a;
+  color: #fff;
+  padding: 40px 20px;
+  margin-top: 60px;
+}
+
+.rodape-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(150px,1fr));
+  gap: 30px;
+  margin-bottom: 20px;
+}
+
+.rodape a {
+  color: #90e0ef;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.copy {
+  text-align: center;
+  font-size: 12px;
+  opacity: 0.7;
+}

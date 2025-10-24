@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>Projeto Web - Client Side | Desenvolvimento de Sistemas</title>
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="CSS/style3.css">
+  
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome para ícones -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+  
+  <!-- Botão de scroll para o topo -->
+  <button id="scrollToTop" class="scroll-to-top" aria-label="Voltar ao topo">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Header fixo com fundo preto preservado -->
+  <header class="topo">
+    <div class="container topo-content">
+      <!-- Logo/Brand -->
+      <div class="logo">
+        <h1>TDS<span>.dev</span></h1>
+      </div>
+      
+      <!-- Menu hamburger para mobile -->
+      <div class="menu-toggle" id="mobile-menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </div>
+      
+      <!-- Navegação principal -->
+      <nav class="nav-menu" id="nav-menu">
+        <ul class="menu">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="html5.html" class="nav-link" target="Carreiras">HTML5</a></li>
+          <li><a href="css.html" class="nav-link" target="CSS">CSS</a></li>
+          <li><a href="js.html" class="nav-link" target="JavaScript">JavaScript</a></li>
+          <li><a href="https://aluno.escoladigital.pr.gov.br/if_formacao_tecnica_profissional" class="nav-link" target="Eptec">EPTec</a></li>
+          <li><a href="#video" class="nav-link">TDS</a></li>
+          <li><a href="#Vagas" class="nav-link">Vagas</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main content -->
+  <main>
+    
+    <!-- Hero Section com animações e parallax -->
+    <section id="home" class="hero">
+      <div class="hero-background"></div>
+      <div class="container hero-content">
+        <div class="hero-text">
+          <h2 class="hero-title">
+            <span class="typing-animation">TÉCNICO EM DESENVOLVIMENTO DE SISTEMAS</span>
+          </h2>
+          <div class="hero-description">
+            <p class="fade-in-text">
+              Seu Futuro Começa Aqui: Torne-se um Técnico em Desenvolvimento de Sistemas e Crie o Amanhã!
+              Vivemos na era digital, onde cada clique, cada aplicativo e cada inovação tecnológica moldam nosso dia a dia. 
+              E no coração de tudo isso? O Desenvolvimento de Sistemas. É a força que impulsiona o progresso, 
+              criando soluções que transformam empresas e revolucionam a vida das pessoas.
+            </p>
+          </div>
+          <div class="hero-buttons">
+            <a href="#tecnologias" class="btn btn-primary">Começar Agora</a>
+            <a href="carreiras.html" class="btn btn-secondary" target="Carreiras">Carreira</a>
+            <a href="#video" class="btn btn-secondary">Ver Vídeo</a>
+          </div>
+        </div>
+        
+        <!-- Imagem com efeitos visuais -->
+        <div class="hero-image">
+          <div class="image-container">
+            <img src="img/tds001.png" alt="Desenvolvimento de Sistemas" class="floating-image">
+            <div class="image-overlay"></div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Indicador de scroll -->
+      <div class="scroll-indicator">
+        <div class="scroll-arrow">
+          <i class="fas fa-chevron-down"></i>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção de Tecnologias com cards animados -->
+    <section id="tecnologias" class="tech-section">
+      <div class="container">
+        <h2 class="section-title">Tecnologias Modernas</h2>
+        <div class="tech-grid">
+          
+          <!-- Card HTML5 -->
+          <div class="tech-card" data-tech="html">
+            <div class="card-icon">
+              <i class="fab fa-html5"></i>
+            </div>
+            <h3>HTML5</h3>
+            <p>Estruture suas páginas com semântica moderna e recursos avançados do HTML5.</p>
+            <div class="card-overlay">
+              <h4>HTML5 Features</h4>
+              <ul>
+                <li>Elementos semânticos</li>
+                <li>APIs modernas</li>
+                <li>Multimedia nativo</li>
+                <li>Formulários avançados</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Card CSS -->
+          <div class="tech-card" data-tech="css">
+            <div class="card-icon">
+              <i class="fab fa-css3-alt"></i>
+            </div>
+            <h3>CSS3</h3>
+            <p>CSS define a apresentação visual dos documentos HTML com animações e layouts responsivos.</p>
+            <div class="card-overlay">
+              <h4>CSS3 Features</h4>
+              <ul>
+                <li>Flexbox & Grid</li>
+                <li>Animações CSS</li>
+                <li>Media Queries</li>
+                <li>Custom Properties</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Card JavaScript -->
+          <div class="tech-card" data-tech="js">
+            <div class="card-icon">
+              <i class="fab fa-js-square"></i>
+            </div>
+            <h3>JavaScript</h3>
+            <p>JS - JavaScript adiciona interatividade e funcionalidades dinâmicas às suas aplicações.</p>
+            <div class="card-overlay">
+              <h4>JavaScript Features</h4>
+              <ul>
+                <li>ES6+ Syntax</li>
+                <li>DOM Manipulation</li>
+                <li>Async Programming</li>
+                <li>Modern Frameworks</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção de Carreira com estatísticas animadas -->
+    <section id="Vagas" class="career-section">
+      <div class="container">
+        <div class="career-content">
+          <div class="career-text">
+            <h2>Sua Carreira em Desenvolvimento</h2>
+            <p>O mercado de trabalho está sedento por talentos capazes de construir o futuro digital – 
+               e essa pode ser a sua chance de fazer a diferença!</p>
+            
+            <!-- Estatísticas animadas -->
+            <div class="stats-grid">
+              <div class="stat-item">
+                <div class="stat-number" data-target="95">85%</div>
+                <div class="stat-label">Taxa de Empregabilidade</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-number" data-target="5500">3400</div>
+                <div class="stat-label">Salário Médio (R$)</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-number" data-target="1200">1200</div>
+                <div class="stat-label">Vagas Abertas/Mês/PR</div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Gráfico ou imagem ilustrativa -->
+          <div class="career-visual">
+            <div class="progress-bars">
+              <div class="progress-item">
+                <span>Front-end Development</span>
+                <div class="progress-bar">
+                  <div class="progress-fill" data-width="90%"></div>
+                </div>
+              </div>
+              <div class="progress-item">
+                <span>Back-end Development</span>
+                <div class="progress-bar">
+                  <div class="progress-fill" data-width="85%"></div>
+                </div>
+              </div>
+              <div class="progress-item">
+                <span>Database Management</span>
+                <div class="progress-bar">
+                  <div class="progress-fill" data-width="80%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção de Vídeo responsiva -->
+    <section id="video" class="video-section">
+      <div class="container">
+        <h2 class="section-title">Conheça o Curso</h2>
+        <div class="video-wrapper">
+          <div class="video-container">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/OpFropC4aV4?si=jpPsI58qeXoybqeD&amp;controls=0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer preservado e melhorado -->
+  <footer class="rodape">
+    <div class="container rodape-content">
+      <div class="footer-section">
+        <h3>HTML</h3>
+        <ul>
+          <li><a href="https://www.devmedia.com.br/comandos-e-tags-html5/23618?gad_source=1&gad_campaignid=22326280955&gclid=Cj0KCQjw0Y3HBhCxARIsAN7931U8huX6zJQguuWlCxBanEO92hFyjC4pRPlfYCPnUKOChTOeaBtTUgEaAv04EALw_wcB" target="Tags e Elementos">Tags e Elementos</a></li>
+          <li><a href="https://w3c.br/sobre-o-w3c/" target="W3C">W3C</a></li>
+          <li><a href="https://www.brasilcode.com.br/html-semantico-o-que-e-por-que-usar-e-principais-tags/" target="Semântica Web">Semântica Web</a></li>
+          </ul>
+      </div>
+      <div class="footer-section">
+        <h3>CSS</h3>
+        <ul>
+          <li><a href="https://prismic.io/blog/css-animation-examples" target="Animações CSS">Animações CSS</a></li>
+          <li><a href="https://developer.mozilla.org/pt-BR/docs/Web/CSS/Pseudo-classes" target="Pseudo-classes">Pseudo-classes</a></li>
+          <li><a href="https://www.rocketseat.com.br/blog/artigos/post/flexbox-grid-layout" target="Flexbox & Grid">Flexbox & Grid</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>JavaScript</h3>
+        <ul>
+          <li><a href="https://www.alura.com.br/artigos/o-que-e-o-dom?utm_term=&utm_campaign=topo-aon-search-gg-dsa-artigos_conteudos&utm_source=google&utm_medium=cpc&campaign_id=11384329873_164068847699_703853156311&utm_id=11384329873_164068847699_703853156311&hsa_acc=7964138385&hsa_cam=topo-aon-search-gg-dsa-artigos_conteudos&hsa_grp=164068847699&hsa_ad=703853156311&hsa_src=g&hsa_tgt=dsa-2273097816642&hsa_kw=&hsa_mt=&hsa_net=google&hsa_ver=3&gad_source=1&gad_campaignid=11384329873&gclid=EAIaIQobChMI58yx99eVkAMVjVNIAB2QNxUJEAAYASAAEgI5UPD_BwE" target="JS BOM">JS DOM</a></li>
+          <li><a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Global_Objects/eval" target="EVAL">Função eval()</a></li>
+          <li><a href="https://www.w3schools.com/nodejs/nodejs_es6.asp" target="ES6">ES6</a></li>
+          
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Outros</h3>
+        <ul>
+          <li><a href="https://developer.mozilla.org/pt-BR/docs/Learn_web_development/Core/Accessibility/HTML" target="Acessibilidade">Acessibilidade</a></li>
+          <li><a href="https://medium.com/@philippebeck/html5-performance-5f65346ccf2f" target="Performance">Performance</a></li>
+          <li><a href="">SEO</a></li>
+        </ul>
+      </div>
+    </div>
+    
+    <!-- Social links -->
+    <div class="footer-social">
+      <div class="container">
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        </div>
+      </div>
+    </div>
+    
+    <p class="copy">&copy; 2025 - Todos os direitos reservados|Desenvolvido por TDS-Altônia 2025.</p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="JS/scripts.js"></script>
+</body>
+</html>
